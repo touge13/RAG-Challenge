@@ -1,0 +1,20 @@
+# Core async HTTP
+aiohttp
+
+# LangChain core (без OpenAI / Google SDK)
+langchain 
+langchain-community 
+langchain-text-splitters
+
+# Embeddings
+scipy 
+scikit-learn 
+sentence-transformers
+
+# Vector store
+faiss-cpu
+
+# PDF loading
+pymupdf
+
+rank-bm25
